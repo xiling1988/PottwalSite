@@ -1,7 +1,5 @@
-import Head from 'next/head'
 import Image from 'next/image'
 import { ChevronRightIcon } from '@heroicons/react/20/solid'
-import { useState } from 'react'
 
 export default function Hero() {
   return (

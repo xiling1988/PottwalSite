@@ -1,9 +1,8 @@
-import Head from 'next/head'
 import Image from 'next/image'
 import Link from 'next/link'
 import clsx from 'clsx'
-import Navbar from '../components/Navbar'
-import Layout from '../components/Layout'
+import Navbar from '../../components/Navbar'
+import Layout from '../../components/Layout'
 
 // import { Container } from '@/components/Container'
 
@@ -32,16 +31,14 @@ function MailIcon(props) {
   )
 }
 
+export const metadata = {
+  title: 'About - Pottwal Solutions',
+  description: 'Pottwal Solutions: Tailored Web Solutions for Your Business',
+}
+
 export default function About() {
   return (
     <div className=''>
-      <Head>
-        <title>About - Pottwal Solutions</title>
-        <meta
-          name='description'
-          content='Pottwal Solutions: Tailored Web Solutions for Your Business'
-        />
-      </Head>
       <Layout>
         <div className='mt-16 pb-12 mx-20 sm:mt-32'>
           <div className='grid grid-cols-1 gap-y-16 lg:grid-cols-2 lg:grid-rows-[auto_1fr] lg:gap-y-12'>
@@ -131,3 +128,4 @@ export default function About() {
     </div>
   )
 }
+

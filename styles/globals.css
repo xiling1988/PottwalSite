@@ -2,6 +2,14 @@
 @tailwind components;
 @tailwind utilities;
 
+@font-face {
+  font-family: 'Cascadia Mono';
+  src: url('/styles/fonts/CascadiaCode-2111.01/ttf/CascadiaMono.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
 @layer base {
   .curly {
     @apply text-red-700;
