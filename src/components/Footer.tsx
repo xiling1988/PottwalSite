@@ -1,6 +1,19 @@
 import Image from "next/image"
+import type { ComponentProps } from 'react'
 
-const navigation = {
+interface NavigationItem {
+  name: string
+  href: string
+}
+
+interface SocialItem extends NavigationItem {
+  icon: React.ComponentType<ComponentProps<'svg'>>
+}
+
+const navigation: {
+  main: NavigationItem[]
+  social: SocialItem[]
+} = {
   main: [
     { name: 'Home', href: '/' },
     { name: 'About', href: '/about' },
@@ -92,7 +105,7 @@ export default function Footer() {
           ))}
         </nav>
         <div className='mt-10 flex justify-center space-x-10'>
-          <Image src={'/img/pottwal_logo.png'} height='150' width={150} />
+          <Image src={'/img/pottwal_logo.png'} height={150} width={150} alt='Pottwal Solutions Logo' />
         </div>
         <p className='mt-10 text-center text-xs leading-5 text-gray-500'>
           &copy; {year} Pottwal Solutions, FZ-LLC, License: 235956/8; All rights
@@ -102,3 +115,4 @@ export default function Footer() {
     </footer>
   )
 }
+

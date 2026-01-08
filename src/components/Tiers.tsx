@@ -1,13 +1,13 @@
 import { CheckIcon } from '@heroicons/react/24/outline'
 
-const customizable = [
+const customizable: string[] = [
   'Use one of our customizable Templates',
   'Overlay your brand look and feel',
   'Dedicated specialist support',
   'Launch facilitation',
   'Post launch aftercare',
 ]
-const bespokePlus = [
+const bespokePlus: string[] = [
   'Let us do it all for you',
   'Bespoke Web Design by our own UI-UX Designers',
   'Bespoke Web/App development',
@@ -16,7 +16,7 @@ const bespokePlus = [
   'Custom CMS and Admin Dashboard',
   'Deployment to your domain',
 ]
-const bespoke = [
+const bespoke: string[] = [
   'Your Website, Your Way!',
   'Web app design workshop',
   'Creation of custom sitemap and Wireframing',
@@ -238,3 +238,4 @@ export default function Tiers() {
     </div>
   )
 }
+

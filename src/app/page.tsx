@@ -1,3 +1,4 @@
+import type { Metadata } from 'next'
 import Hero from '../components/Hero'
 import Navbar from '../components/Navbar'
 import Tiers from '../components/Tiers'
@@ -6,7 +7,7 @@ import Testimonials from '../components/Testimonials'
 import Footer from '../components/Footer'
 import Contact from '../components/Contact'
 
-export const metadata = {
+export const metadata: Metadata = {
   title: 'Pottwal Solutions',
   description: 'Pottwal Solutions: Tailored Web Solutions for Your Business',
 }

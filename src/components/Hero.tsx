@@ -9,31 +9,9 @@ export default function Hero() {
           <div className='px-6 lg:px-0 lg:pt-4'>
             <div className='mx-auto max-w-2xl'>
               <div className='max-w-lg'>
-                {/* <Image
-                width={100}
-                height={100}
-                unoptimized
-                  className='h-32 w-32'
-                  src='/img/pottwal_logo.png'
-                  alt='Your Company'
-                /> */}
-                {/* <div className='mt-24 sm:mt-32 lg:mt-16'>
-                  <a href='#' className='inline-flex space-x-6'>
-                    <span className='rounded-full bg-indigo-600/10 px-3 py-1 text-sm font-semibold leading-6 text-indigo-600 ring-1 ring-inset ring-indigo-600/10'>
-                      What's new
-                    </span>
-                    <span className='inline-flex items-center space-x-2 text-sm font-medium leading-6 text-gray-600'>
-                      <span>Just shipped v0.1.0</span>
-                      <ChevronRightIcon
-                        className='h-5 w-5 text-gray-400'
-                        aria-hidden='true'
-                      />
-                    </span>
-                  </a>
-                </div> */}
                 <div className='mt-10 sm:mt-1 flex justify-center space-x-10'>
-          <Image src={'/img/pottwal_logo.png'} height='150' width={150} />
-        </div>
+                  <Image src={'/img/pottwal_logo.png'} height={150} width={150} alt='Pottwal Solutions Logo' />
+                </div>
                 <h1 className='mt-10 text-4xl font-bold tracking-tight text-gray-900 sm:text-6xl'>
                   The website your business dreams of
                 </h1>
@@ -47,7 +25,6 @@ export default function Hero() {
                   >
                     Get in touch
                   </a>
-                  
                 </div>
               </div>
             </div>
@@ -128,7 +105,7 @@ export default function Hero() {
                           <br />
                           <p>return ( </p>
                           <div className='ml-5'>
-                          <p className='text-red-700'>
+                            <p className='text-red-700'>
                               <span>{'<GoodBrandImage '}</span>
                               <span className='text-yellow-300'>{`for={`}</span>
                               <span className='text-sky-300'> users </span>
@@ -145,14 +122,13 @@ export default function Hero() {
                             <p className='text-red-700'>
                               {'<HappyCustomers />'}
                             </p>
-                            
                           </div>
 
                           <p>)</p>
                         </div>
                         <p>{'};'}</p>
                         <br />
-                          <p className='text-blue-600'>
+                        <p className='text-blue-600'>
                           export default function{' '}
                           <span className='text-orange-400'>MyDreamWebApp</span>
                           <span className='text-yellow-200'>() {`${'{'}`}</span>
@@ -174,3 +150,4 @@ export default function Hero() {
     </div>
   )
 }
+

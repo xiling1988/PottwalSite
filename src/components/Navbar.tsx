@@ -6,7 +6,7 @@ import { Bars3Icon, BellIcon, XMarkIcon } from '@heroicons/react/24/outline'
 import Image from 'next/image'
 import Link from 'next/link'
 
-function classNames(...classes) {
+function classNames(...classes: (string | boolean | undefined)[]): string {
   return classes.filter(Boolean).join(' ')
 }
 
@@ -16,7 +16,7 @@ export default function Navbar() {
       as='nav'
       className='bg-black shadow max-w-9xl w-full top-0 px-2 sm:px-6 fixed z-20 lg:px-8'
     >
-      {({ open }) => (
+      {({ open }: { open: boolean }) => (
         <>
           <div className='mx-auto max-w-9xl bg-black w-full px-0'>
             <div className='relative flex h-16 justify-between'>
@@ -45,7 +45,6 @@ export default function Navbar() {
                   </Link>
                 </div>
                 <div className='hidden sm:ml-6 sm:flex sm:space-x-8'>
-                  {/* Current: "border-indigo-500 text-gray-900", Default: "border-transparent text-gray-500 hover:border-gray-300 hover:text-gray-700" */}
                   <a
                     href='#'
                     className='inline-flex items-center border-b-2 border-transparent px-1 pt-1 text-sm font-medium text-gray-300 hover:border-gray-400 hover:text-gray-400'
@@ -71,7 +70,6 @@ export default function Navbar() {
 
           <Disclosure.Panel className='sm:hidden'>
             <div className='space-y-1 pt-2 pb-4 transition-all'>
-              {/* Current: "bg-indigo-50 border-indigo-500 text-indigo-700", Default: "border-transparent text-gray-500 hover:bg-gray-50 hover:border-gray-300 hover:text-gray-700" */}
               <Disclosure.Button
                 as='a'
                 href='#'
@@ -100,3 +98,4 @@ export default function Navbar() {
     </Disclosure>
   )
 }
+

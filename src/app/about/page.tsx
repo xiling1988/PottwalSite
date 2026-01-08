@@ -1,12 +1,18 @@
+import type { Metadata } from 'next'
 import Image from 'next/image'
 import Link from 'next/link'
 import clsx from 'clsx'
 import Navbar from '../../components/Navbar'
 import Layout from '../../components/Layout'
 
-// import { Container } from '@/components/Container'
+interface SocialLinkProps {
+  className?: string
+  href: string
+  children: React.ReactNode
+  icon: React.ComponentType<{ className?: string }>
+}
 
-function SocialLink({ className, href, children, icon: Icon }) {
+function SocialLink({ className, href, children, icon: Icon }: SocialLinkProps) {
   return (
     <li className={clsx(className, 'flex')}>
       <Link
@@ -20,7 +26,7 @@ function SocialLink({ className, href, children, icon: Icon }) {
   )
 }
 
-function MailIcon(props) {
+function MailIcon(props: React.SVGProps<SVGSVGElement>) {
   return (
     <svg viewBox='0 0 24 24' aria-hidden='true' {...props}>
       <path
@@ -31,7 +37,7 @@ function MailIcon(props) {
   )
 }
 
-export const metadata = {
+export const metadata: Metadata = {
   title: 'About - Pottwal Solutions',
   description: 'Pottwal Solutions: Tailored Web Solutions for Your Business',
 }

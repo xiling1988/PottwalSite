@@ -49,14 +49,10 @@ export default function Contact() {
                     width={100}
                     src={'/img/whatsapp.png'}
                     className='h-10 inline w-10 flex-shrink-0 text-gray-400'
+                    alt='WhatsApp'
                   ></Image>
-                  {/* <PhoneIcon
-                    className='h-6 w-6 flex-shrink-0 text-gray-400'
-                    aria-hidden='true'
-                  /> */}
 
                   <Link href={'https://wa.me/971526254042'} className='ml-3'>
-                    {/* <Image height={100} width={100} src={'/img/whatsapp.png'} className='h-10 inline w-10 flex-shrink-0 text-gray-400'></Image> */}
                     +971 (0) 526 254 042
                   </Link>
                 </dd>
@@ -153,3 +149,4 @@ export default function Contact() {
     </div>
   )
 }
+

@@ -4,8 +4,15 @@ import {
   FingerPrintIcon,
   LockClosedIcon,
 } from '@heroicons/react/24/outline'
+import type { ComponentProps } from 'react'
 
-const features = [
+interface Feature {
+  name: string
+  description: string
+  icon: React.ComponentType<ComponentProps<'svg'>>
+}
+
+const features: Feature[] = [
   {
     name: 'Landing Pages',
     description:
@@ -76,3 +83,4 @@ export default function Features() {
     </div>
   )
 }
+
